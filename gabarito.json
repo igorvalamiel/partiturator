@@ -1,0 +1,93 @@
+[
+    {
+        "nota_midi": 76,
+        "f0_hz": 659.26,
+        "t_inicio": 0.0,
+        "t_fim": 1.0,
+        "duracao": 1.0
+    },
+    {
+        "nota_midi": 79,
+        "f0_hz": 783.99,
+        "t_inicio": 1.0,
+        "t_fim": 2.0,
+        "duracao": 1.0
+    },
+    {
+        "nota_midi": 78,
+        "f0_hz": 739.99,
+        "t_inicio": 2.0,
+        "t_fim": 3.5,
+        "duracao": 1.5
+    },
+    {
+        "nota_midi": 74,
+        "f0_hz": 587.33,
+        "t_inicio": 3.5,
+        "t_fim": 4.0,
+        "duracao": 0.5
+    },
+    {
+        "nota_midi": 76,
+        "f0_hz": 659.26,
+        "t_inicio": 4.0,
+        "t_fim": 5.0,
+        "duracao": 1.0
+    },
+    {
+        "nota_midi": 71,
+        "f0_hz": 493.88,
+        "t_inicio": 5.0,
+        "t_fim": 8.0,
+        "duracao": 3.0
+    },
+    {
+        "nota_midi": 76,
+        "f0_hz": 659.26,
+        "t_inicio": 8.0,
+        "t_fim": 9.0,
+        "duracao": 1.0
+    },
+    {
+        "nota_midi": 79,
+        "f0_hz": 783.99,
+        "t_inicio": 9.0,
+        "t_fim": 10.0,
+        "duracao": 1.0
+    },
+    {
+        "nota_midi": 78,
+        "f0_hz": 739.99,
+        "t_inicio": 10.0,
+        "t_fim": 11.5,
+        "duracao": 1.5
+    },
+    {
+        "nota_midi": 71,
+        "f0_hz": 493.88,
+        "t_inicio": 11.5,
+        "t_fim": 12.0,
+        "duracao": 0.5
+    },
+    {
+        "nota_midi": 76,
+        "f0_hz": 659.26,
+        "t_inicio": 12.0,
+        "t_fim": 12.5,
+        "duracao": 0.5
+    },
+    {
+        "nota_midi": 79,
+        "f0_hz": 783.99,
+        "t_inicio": 12.5,
+        "t_fim": 13.0,
+        "duracao": 0.5
+    },
+    {
+        "nota_midi": 83,
+        "f0_hz": 987.77,
+        "t_inicio": 13.0,
+        "t_fim": 16.0,
+        "duracao": 3.0
+    }
+]
