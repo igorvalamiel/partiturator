@@ -137,7 +137,7 @@ if __name__ == "__main__":
     wavfile.write(f"audio_ruidoso_{int(SNR_TESTE)}dB.wav", fs, (sinal_ruidoso * 32767).astype(np.int16))
     
     # Salva o gabarito em JSON
-    with open("gabarito.json", "w", encoding="utf-8") as f:
+    with open("gabarito_lugias_song.json", "w", encoding="utf-8") as f:
         json.dump(gabarito, f, indent=4, ensure_ascii=False)
         
     print(f"Áudios e gabarito gerados com sucesso!")
