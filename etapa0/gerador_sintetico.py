@@ -2,6 +2,29 @@ import numpy as np
 from scipy.io import wavfile
 import json
 
+melodia_teste = [
+    # Compasso 1
+    (76, 1.00),  # E5
+    (79, 1.00),  # G5
+    (78, 1.50),  # F#5
+    (74, 0.50),  # D5
+
+    # Compasso 2
+    (76, 1.00),  # E5
+    (71, 3.00),  # B4
+
+    # Compasso 3
+    (76, 1.00),  # E5
+    (79, 1.00),  # G5
+    (78, 1.50),  # F#5
+    (71, 0.50),  # B4
+
+    # Compasso 4
+    (76, 0.50),  # E5 — Colcheia
+    (79, 0.50),  # G5 — Colcheia
+    (83, 3.00),  # B5 — Mínima pontuada
+]
+
 def midi_para_hz(nota_midi):
     """
     Converte o número da nota MIDI para frequência em Hertz (Hz).
