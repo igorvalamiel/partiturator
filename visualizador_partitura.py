@@ -16,7 +16,7 @@ Instalação: pip install verovio resvg-py numpy
 """
 import argparse
 import json
-import xml.sax.saxutils as sx
+import xml.sax.saxutils as sx 
 from pathlib import Path
 
 import numpy as np

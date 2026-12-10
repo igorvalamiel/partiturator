@@ -10,7 +10,7 @@ from etapa2.estimador_pitch import estimar_pitch_sinal
 from etapa3.segmentador_viterbi import algoritmo_viterbi, agrupar_eventos_notas
 from etapa4.exportador_midi import quantizar_ritmo
 
-DIR_ETAPA0 = Path(__file__).resolve().parent / "etapa0"
+DIR_ETAPA0 = Path(__file__).resolve().parent / "etapa0" 
 DIR_ETAPA2 = Path(__file__).resolve().parent / "etapa2"
 
 def executar_benchmark_snr():

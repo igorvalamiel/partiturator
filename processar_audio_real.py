@@ -11,7 +11,7 @@ from etapa4.exportador_midi import quantizar_ritmo, criar_ficheiro_midi_puro_pyt
 
 def transcrever_audio_real(caminho_wav):
     fs_orig, sinal = wavfile.read(caminho_wav)
-    if len(sinal.shape) > 1:
+    if len(sinal.shape) > 1: 
         sinal = np.mean(sinal, axis=1)
     sinal = sinal.astype(np.float32)
     if np.max(np.abs(sinal)) > 0:
